@@ -86,8 +86,12 @@ kubectl -n arbitrag create secret generic groq --from-env-file=<(grep '^GROQ_API
 kubectl apply -f k8s/
 kubectl -n arbitrag get svc front   # EXTERNAL-IP = adresse publique de l'app
 
-# 4. Après la séance : tout supprimer pour ne pas consommer de crédits
-cd terraform && terraform destroy
+# 4. Après la séance : supprimer le cluster pour ne pas consommer de crédits
+kubectl delete namespace arbitrag   # supprime aussi le load balancer et le disque
+cd terraform && terraform destroy -auto-approve \
+  -target=google_container_node_pool.noeuds -target=google_container_cluster.arbitrag
+# Le registre d'images reste (quelques centimes par mois).
+# À la fin du cours : terraform destroy, sans -target, supprime tout.
 ```
 
 ## Corpus

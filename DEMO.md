@@ -54,5 +54,9 @@ Ouvrir `http://<EXTERNAL-IP>` une fois pour vérifier que tout répond.
 ## Après la soutenance
 
 ```bash
-cd terraform && terraform destroy -auto-approve
+kubectl delete namespace arbitrag   # supprime aussi le load balancer et le disque
+cd terraform && terraform destroy -auto-approve \
+  -target=google_container_node_pool.noeuds -target=google_container_cluster.arbitrag
+# Le registre d'images reste (quelques centimes par mois).
+# À la fin du cours : terraform destroy, sans -target, supprime tout.
 ```
