@@ -1,0 +1,26 @@
+# Test local des 3 tiers avant Kubernetes : docker compose up --build
+# puis ouvrir http://localhost:8501
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: arbitrag
+      POSTGRES_PASSWORD: arbitrag
+      POSTGRES_DB: arbitrag
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "arbitrag"]
+      interval: 2s
+      retries: 15
+  api:
+    build: {context: ., dockerfile: api/Dockerfile}
+    environment:
+      DATABASE_URL: postgresql://arbitrag:arbitrag@db:5432/arbitrag
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    depends_on:
+      db: {condition: service_healthy}
+  front:
+    build: front
+    environment:
+      API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]

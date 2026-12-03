@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+pyarrow
+scikit-learn
+python-dotenv
+psycopg[binary]

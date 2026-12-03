@@ -1,0 +1,12 @@
+question_id,fichier,motif,remplacement,reponse_modifiee
+7,uno-express.txt,Distribuez 5(\s+cartes),Distribuez 9\1,9 cartes.
+11,dobble.pdf,\b55(\s+cartes),47\1,"47 cartes, 8 symboles par carte."
+89,skyjo.txt,\b100(\s+points),150\1,150 points.
+17,monopoly.txt,Même(\s+en\s+prison\W+un\s+joueur\s+)peut,Pendant\1ne peut pas,"Non, en prison on ne peut pas percevoir de loyers."
+24,catan.txt,\b10(\s+points),13\1,13 points de victoire.
+28,wingspan.pdf,\b4(\s+manches),6\1,6 manches.
+28,wingspan.pdf,\b4e(\s+manche),6e\1,6 manches.
+34,aventuriers-du-rail.pdf,\b45\b,38,38 wagons.
+38,carcassonne.pdf,\b9(\s+points),12\1,12 points.
+42,harmonies.pdf,\b4(\s+cartes)(?!\s+Aide),6\1,6 au maximum.
+18,monopoly.txt,Aucun(\s+joueur\s+)ne\s+doit(\s+prêter),Un\1peut\2,"Oui, un joueur peut prêter de l'argent."

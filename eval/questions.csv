@@ -1,0 +1,90 @@
+id,jeu,question,reponse_attendue,source_attendue,difficulte,formulation
+1,skyjo,"Au Skyjo, combien de cartes reçoit chaque joueur au début d'une manche ?","12 cartes, placées face cachée en 4 rangées verticales de 3.",skyjo p.2,direct,livret
+2,skyjo,"Au Skyjo, que se passe-t-il si je refuse la carte que je viens de piocher ?",Je la pose sur la défausse et je dois révéler une de mes cartes cachées. Mon tour est terminé.,skyjo p.2,direct,livret
+3,skyjo,"Au Skyjo, j'ai terminé la manche mais un autre joueur a exactement le même score que moi, le plus bas. Que se passe-t-il ?","Mes points de la manche sont doublés (un score inférieur ou égal suffit), s'ils sont positifs.",skyjo p.2,cas_limite,livret
+4,skyjo,"Au Skyjo, j'ai terminé la manche avec un score négatif qui n'est pas le plus bas. Mes points sont-ils doublés ?","Non, le doublement ne s'applique qu'aux points positifs, pas à zéro ni aux négatifs.",skyjo p.2,cas_limite,livret
+5,skyjo,"Au Skyjo, que faire quand une colonne contient trois cartes identiques après un échange avec la pioche ?","Toute la rangée verticale est défaussée, les trois cartes étant posées après la carte échangée.",skyjo p.3,combinaison,livret
+6,skyjo,Combien de joueurs peuvent jouer au Skyjo ?,Le livret ne le dit pas.,,hors_livret,livret
+7,uno-express,"À UNO Express, combien de cartes distribue-t-on à chaque joueur ?",5 cartes.,uno-express p.1,direct,livret
+8,uno-express,"À UNO Express, ai-je le droit de piocher alors que j'ai une carte jouable ?","Oui, on peut choisir de piocher plutôt que de jouer une carte.",uno-express p.1,cas_limite,livret
+9,uno-express,"À UNO Express, j'ai oublié de crier UNO et un autre joueur le crie avant moi. Que se passe-t-il ?","Je pioche 2 cartes, s'il l'a crié avant que le joueur suivant ne joue.",uno-express p.1,direct,livret
+10,uno-express,"À UNO Express, je défie un Joker +2 et celui qui l'a posé n'avait pas la couleur de la défausse. Combien de cartes dois-je piocher ?","4 cartes au lieu de 2, et je passe mon tour.",uno-express p.1,combinaison,livret
+11,dobble,Combien de cartes et de symboles par carte contient Dobble ?,"55 cartes, 8 symboles par carte.",dobble p.2,direct,livret
+12,dobble,"À Dobble, dans La patate chaude, qui perd la manche ?",Le joueur qui a toutes les cartes.,dobble p.11,direct,livret
+13,dobble,"À Dobble, que se passe-t-il si plusieurs joueurs nomment le symbole en même temps ?",Le premier qui prend ou pose la carte gagne.,dobble p.4,cas_limite,livret
+14,dobble,"À Dobble, que se passe-t-il si je nomme un mauvais symbole ?",Le livret ne prévoit pas ce cas.,,hors_livret,livret
+15,monopoly,"Au Monopoly, combien d'argent reçoit chaque joueur au début de la partie ?",1500 $.,monopoly p.1,direct,livret
+16,monopoly,"Au Monopoly, comment sortir de prison ?","Faire un doublet dans les trois tours suivants, acheter ou utiliser une carte « Sortez de prison sans frais », ou payer 50 $ avant de lancer les dés ; au troisième tour sans doublet, l'amende est obligatoire.",monopoly p.2;monopoly p.3,combinaison,livret
+17,monopoly,"Au Monopoly, est-ce que je peux toucher des loyers pendant que je suis en prison ?","Oui. On peut aussi construire, vendre et acheter des propriétés.",monopoly p.3,cas_limite,livret
+18,monopoly,"Au Monopoly, un joueur peut-il prêter de l'argent à un autre joueur ?","Non, aucun joueur ne doit prêter ou emprunter à un autre joueur.",monopoly p.4,direct,livret
+19,loups-garous,"Aux Loups-Garous de Thiercelieux, que se passe-t-il en cas d'égalité au vote du village ?","Livret de base : les joueurs revotent pour départager. Règles reprises dans « Le Village » : le Capitaine tranche s'il est présent ; sinon on revote, et si l'égalité persiste personne n'est éliminé.",loups-garous p.4;loups-garous__le-village p.4,cas_limite,livret
+20,loups-garous,"Aux Loups-Garous, la Petite Fille se fait surprendre en espionnant. Que lui arrive-t-il ?","Elle est dévorée immédiatement, en silence, à la place de la victime désignée (« meurt » dans le livret de base, « pourra être dévorée » dans « Le Village »).",loups-garous p.2;loups-garous__le-village p.3,direct,livret
+21,loups-garous,"Aux Loups-Garous, les loups dévorent un amoureux et l'autre amoureux est le Chasseur. Que devient le Chasseur ?",Il meurt de chagrin immédiatement. Le livret ne précise pas s'il peut alors tirer.,loups-garous p.1;loups-garous p.2;loups-garous__le-village p.2,combinaison,livret
+22,loups-garous,"Dans l'extension Le Village, le Barbier peut-il éliminer un Vagabond ?",Non.,loups-garous__le-village p.7,direct,livret
+23,loups-garous,"Aux Loups-Garous, de combien de temps le village dispose-t-il pour débattre avant de voter ?",Le livret ne le dit pas.,,hors_livret,livret
+24,catan,"À Catan, combien de points de victoire faut-il pour gagner ?","10 points de victoire, atteints pendant son tour.",catan p.1;catan p.3,direct,livret
+25,catan,"À Catan, j'ai 9 cartes Ressource et quelqu'un fait 7 aux dés. Combien dois-je en défausser ?","4 (la moitié, arrondie à l'inférieur).",catan p.3;catan p.5,cas_limite,livret
+26,catan,"À Catan, puis-je jouer une carte Chevalier achetée pendant ce tour ?","Non, une carte Développement achetée pendant le tour ne peut pas être jouée.",catan p.3;catan p.5,cas_limite,livret
+27,catan,Combien de temps dure une partie de Catan ?,Le livret ne le dit pas.,,hors_livret,livret
+28,wingspan,En combien de manches se joue Wingspan ?,4 manches.,wingspan p.4;wingspan p.5,direct,livret
+29,wingspan,"À Wingspan, qui gagne en cas d'égalité de points ?","Le joueur avec le plus de jetons Nourriture inutilisés ; si l'égalité persiste, la victoire est partagée.",wingspan p.5,direct,livret
+30,wingspan,"À Wingspan, combien d'œufs faut-il payer pour poser un oiseau dans la 4e colonne ?",2 œufs.,wingspan p.6,direct,livret
+31,root,"À Root, comment contrôle-t-on une clairière et que se passe-t-il en cas d'égalité ?","On a le plus grand total de guerriers et de bâtiments ; en cas d'égalité, personne ne la contrôle.",root p.5,direct,livret
+32,root,"À Root, je défends sans aucun guerrier dans la clairière. Puis-je quand même jouer une embuscade, et qu'est-ce que l'attaquant gagne ?","Oui, l'embuscade reste possible ; l'attaquant inflige une perte supplémentaire car le défenseur est sans défense.",root p.8;root p.9,combinaison,livret
+33,loups-garous,"Aux Loups-Garous, quels sont les pouvoirs de la Sorcière ?","Deux potions, chacune utilisable une seule fois : guérison (ressusciter la victime des Loups-Garous) et empoisonnement (éliminer un joueur). Elle peut utiliser les deux la même nuit et se guérir elle-même.",loups-garous__le-village p.2,direct,livret
+34,aventuriers-du-rail,"Aux Aventuriers du Rail, combien de wagons reçoit chaque joueur au début ?",45 wagons.,aventuriers-du-rail p.2,direct,livret
+35,aventuriers-du-rail,"Aux Aventuriers du Rail, je prends une locomotive visible : est-ce que je peux prendre une deuxième carte ?",Non. Une locomotive visible doit être la première carte du tour et on ne peut pas en prendre d'autre.,aventuriers-du-rail p.3,cas_limite,livret
+36,aventuriers-du-rail,"Aux Aventuriers du Rail, quand est-ce que la partie se termine ?","Quand un joueur a 0, 1 ou 2 wagons en réserve après son tour : chaque joueur, lui compris, joue un dernier tour.",aventuriers-du-rail p.4,direct,livret
+37,aventuriers-du-rail,"Aux Aventuriers du Rail, peut-on échanger des cartes wagon avec un autre joueur ?",Le livret ne le dit pas.,,hors_livret,livret
+38,carcassonne,"À Carcassonne, combien de points vaut une abbaye entourée de toutes ses tuiles ?",9 points.,carcassonne p.5,direct,livret
+39,carcassonne,"À Carcassonne, je pioche une tuile que je ne peux poser nulle part. Je fais quoi ?",Je la range dans la boîte et j'en pioche une nouvelle.,carcassonne p.5,cas_limite,livret
+40,carcassonne,"À Carcassonne, deux joueurs ont autant de meeple dans une ville terminée. Qui marque les points ?",Chacun des deux marque la totalité des points.,carcassonne p.5,cas_limite,livret
+41,carcassonne,"À Carcassonne, combien rapporte une ville avec un blason, terminée en cours de partie ou restée inachevée à la fin ?",Terminée : 2 points par tuile et 2 par blason. Inachevée à la fin : 1 point par tuile et 1 par blason.,carcassonne p.4;carcassonne p.5;carcassonne p.6,combinaison,livret
+42,harmonies,"Dans Harmonies, combien de cartes Animal puis-je avoir en même temps au-dessus de mon plateau ?",4 au maximum.,harmonies p.3;harmonies p.7,direct,livret
+43,harmonies,"Dans Harmonies, une montagne toute seule rapporte-t-elle des points ?","Non, une Montagne qui ne touche aucune autre Montagne ne rapporte rien.",harmonies p.5,cas_limite,livret
+44,harmonies,"Dans Harmonies, qu'est-ce qui déclenche la fin de la partie ?","Le sac est vide au moment de compléter le plateau central, ou un joueur finit son tour avec 2 cases libres ou moins ; on termine le tour de table.",harmonies p.4;harmonies p.7,combinaison,livret
+45,harmonies,"Dans Harmonies, en cas d'égalité de points, qui gagne ?",Celui qui a posé le plus de cubes Animal ; sinon la victoire est partagée.,harmonies p.4,direct,livret
+46,root,"À Root, il faut monter jusqu'à combien pour l'emporter ?",30 points de victoire (ou accomplir une carte Domination).,root p.2,direct,joueur
+47,root,"À Root, mon tour est découpé comment ?","Trois phases dans l'ordre : Aurore, Jour, Crépuscule.",root p.2,direct,joueur
+48,root,"À Root, j'ai une carte oiseau : je peux m'en servir à la place d'une carte renard ?","Oui, l'oiseau est un joker. L'inverse est interdit : une dépense d'oiseau ne se remplace pas.",root p.6,cas_limite,joueur
+49,root,"À Root, j'attaque avec un seul bonhomme et les dés donnent 3 et 2. Je fais combien de dégâts ?",1 : on ne peut pas infliger plus de pertes que son nombre de guerriers dans la clairière.,root p.8,combinaison,joueur
+50,root,"À Root, je suis minoritaire là où je suis, mais majoritaire à côté. Je peux y aller ?","Oui, il suffit de contrôler la clairière de départ ou celle d'arrivée.",root p.5,cas_limite,joueur
+51,root,"À Root, on a combien de temps maximum pour jouer son tour ?",Le livret ne le dit pas.,,hors_livret,joueur
+52,skyjo,"Au Skyjo, qui démarre la toute première manche ?",Celui dont les deux cartes visibles ont la somme la plus élevée.,skyjo p.2,direct,joueur
+53,skyjo,"Au Skyjo, il n'y a plus rien à piocher, on fait quoi ?",Le livret ne le dit pas.,,hors_livret,joueur
+54,uno-express,"À UNO Express, la carte retournée au tout début est une carte spéciale. Ça fait quoi ?",On l'ignore et on retourne la suivante.,uno-express p.1,cas_limite,joueur
+55,uno-express,"À UNO Express, quand on compte les points, un joker vaut combien ?",50 points.,uno-express p.1,direct,joueur
+56,uno-express,"À UNO Express, est-ce que je peux balancer mon Joker +2 quand ça me chante ?","Non, seulement si je n'ai aucune carte de la couleur de la défausse.",uno-express p.1,cas_limite,joueur
+57,uno-express,"À UNO Express, le paquet est fini, comment on continue ?",On mélange la défausse pour former une nouvelle pioche.,uno-express p.1,direct,joueur
+58,dobble,"À Dobble, dans Le puits, comment on gagne ?",En étant le premier à se débarrasser de toutes ses cartes.,dobble p.8;dobble p.9,direct,joueur
+59,dobble,"À Dobble, pour Le triplé gagnant, on étale combien de cartes ?",9 cartes face visible.,dobble p.14,direct,joueur
+60,dobble,"À Dobble, on finit à trois à égalité. Comment on tranche ?",Une manche du mini-jeu La patate chaude.,dobble p.4,cas_limite,joueur
+61,dobble,"À Dobble, on peut être combien au maximum ?",Le livret ne le dit pas.,,hors_livret,joueur
+62,monopoly,"Au Monopoly, je ne veux pas acheter la case où je suis. Elle devient quoi ?","Le Banquier la met aux enchères ; tous peuvent enchérir, y compris moi.",monopoly p.2,direct,joueur
+63,monopoly,"Au Monopoly, j'ai oublié de réclamer mon loyer et deux joueurs ont déjà joué. C'est perdu ?",Oui : le loyer doit être demandé avant que le deuxième joueur suivant ait lancé les dés.,monopoly p.2,cas_limite,joueur
+64,monopoly,"Au Monopoly, je veux un hôtel mais une de mes rues n'a que trois maisons. Possible ?","Non, il faut quatre maisons sur chaque terrain du groupe de couleur.",monopoly p.3,combinaison,joueur
+65,monopoly,"Au Monopoly, quand je tombe sur le stationnement gratuit, je ramasse un pactole ?","Non, on ne reçoit rien.",monopoly p.3,cas_limite,joueur
+66,loups-garous,"Aux Loups-Garous, le Voleur voit deux loups au milieu. Il peut garder sa carte ?","Non, il doit l'échanger contre un des deux Loups-Garous.",loups-garous p.2;loups-garous__le-village p.2,cas_limite,joueur
+67,loups-garous,"Aux Loups-Garous, extension Le Village : on peut voter contre le Tavernier ?","Non, sauf s'il a perdu son immunité en ayant voté contre un joueur éliminé.",loups-garous__le-village p.7,combinaison,joueur
+68,catan,"À Catan, ce n'est pas mon tour. Je peux troquer avec un autre joueur qui ne joue pas non plus ?","Non, on ne peut échanger qu'avec le joueur actif.",catan p.2,cas_limite,joueur
+69,catan,"À Catan, ça coûte quoi de transformer une colonie en ville ?",3 minerais et 2 blés.,catan p.3,direct,joueur
+70,catan,"À Catan, le brigand est posé là où j'ai une ville et le chiffre tombe. Je touche quoi ?",Rien : la tuile occupée par le Voleur ne produit pas.,catan p.3,combinaison,joueur
+71,catan,"À Catan, la carte Monopole me rapporte quoi exactement ?",Tous les autres me donnent toutes leurs cartes de la ressource que je nomme.,catan p.6,direct,joueur
+72,wingspan,"À Wingspan, je peux mettre combien d'oiseaux au maximum sur une même ligne ?",5.,wingspan p.6,direct,joueur
+73,wingspan,"À Wingspan, il me manque un poisson pour poser mon oiseau. Je peux compenser ?","Oui, 2 jetons Nourriture quelconques valent 1 jeton au choix, seulement pour jouer un oiseau.",wingspan p.6,cas_limite,joueur
+74,wingspan,"À Wingspan, tous les dés restants montrent la même chose et je vais me servir. J'ai une option ?","Oui, je peux relancer les 5 dés d'abord.",wingspan p.7,cas_limite,joueur
+75,wingspan,"À Wingspan, on commence avec quoi en main ?","5 cartes Oiseau, 2 cartes Bonus, 5 jetons Nourriture et 8 cubes Action, puis on défausse.",wingspan p.2,direct,joueur
+76,wingspan,"À Wingspan, je peux donner de la nourriture à mon voisin ?",Le livret ne le dit pas.,,hors_livret,joueur
+77,aventuriers-du-rail,"Aux Aventuriers du Rail, j'ai combien de cartes en main en démarrant ?",4 cartes wagon (les tickets en plus).,aventuriers-du-rail p.2,direct,joueur
+78,aventuriers-du-rail,"Aux Aventuriers du Rail, on joue à deux : mon adversaire a pris une des deux voies parallèles. Je peux prendre l'autre ?","Non, à 2 ou 3 joueurs une seule des deux est utilisable.",aventuriers-du-rail p.4,cas_limite,joueur
+79,aventuriers-du-rail,"Aux Aventuriers du Rail, je n'ai pas réussi à relier mes deux villes. Ça me coûte quelque chose ?","Oui, la valeur du ticket est soustraite de mon score à la fin.",aventuriers-du-rail p.3;aventuriers-du-rail p.4,combinaison,joueur
+80,aventuriers-du-rail,"Aux Aventuriers du Rail, deux joueurs ont le plus grand trajet à égalité. Qui touche le bonus ?",Tous les ex æquo marquent les 10 points.,aventuriers-du-rail p.4,cas_limite,joueur
+81,carcassonne,"À Carcassonne, chacun démarre avec combien de bonshommes disponibles ?",7 meeple en réserve (le 8e sert de pion de score).,carcassonne p.2,direct,joueur
+82,carcassonne,"À Carcassonne, je peux glisser un bonhomme sur une tuile posée au tour d'avant ?","Non, seulement sur la tuile que je viens de placer.",carcassonne p.5,cas_limite,joueur
+83,carcassonne,"À Carcassonne, c'est quand que ça s'arrête ?",Quand un joueur ne peut plus ni piocher ni placer de tuile.,carcassonne p.6,direct,joueur
+84,carcassonne,"À Carcassonne, on découvre après coup qu'une tuile a été mal posée. Que faire ?",Le livret ne le dit pas.,,hors_livret,joueur
+85,harmonies,"Dans Harmonies, à chaque tour je prends combien de pions de couleur ?",Les 3 jetons d'un des emplacements du plateau central.,harmonies p.3,direct,joueur
+86,harmonies,"Dans Harmonies, j'ai six jaunes qui se touchent : ça fait trois champs ?","Non, un seul Champ, soit 5 points.",harmonies p.5,cas_limite,joueur
+87,harmonies,"Dans Harmonies, je recouvre le décor qui m'avait permis d'installer une bête. Je la perds ?","Non, le cube posé reste définitivement.",harmonies p.4;harmonies p.7,combinaison,joueur
+88,harmonies,"Dans Harmonies, une partie prend combien de minutes ?",Le livret ne le dit pas.,,hors_livret,joueur
+89,skyjo,"Au Skyjo, à partir de quel score la partie s'arrête ?",Dès qu'un joueur atteint 100 points ou plus.,skyjo p.2;skyjo p.3,direct,joueur

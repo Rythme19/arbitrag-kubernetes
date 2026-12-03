@@ -1,0 +1,29 @@
+# Tier 1 : l'interface Streamlit, seule partie ouverte vers l'extérieur.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: front, namespace: arbitrag}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: front}}
+  template:
+    metadata: {labels: {app: front}}
+    spec:
+      containers:
+        - name: front
+          image: europe-west3-docker.pkg.dev/project-541d9770-80de-487d-bd3/arbitrag/arbitrag-front:1.0
+          imagePullPolicy: IfNotPresent
+          env:
+            - {name: API_URL, value: "http://api:8000"}
+          ports: [{containerPort: 8501}]
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
+---
+# LoadBalancer : une IP publique (sur GKE) ou localhost (Docker Desktop).
+apiVersion: v1
+kind: Service
+metadata: {name: front, namespace: arbitrag}
+spec:
+  type: LoadBalancer
+  selector: {app: front}
+  ports: [{port: 80, targetPort: 8501}]

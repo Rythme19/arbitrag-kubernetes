@@ -1,0 +1,5 @@
+# Un namespace = une "boîte" qui regroupe tous les objets du projet.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: arbitrag

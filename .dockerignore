@@ -1,0 +1,7 @@
+.env
+data/raw
+data/originaux
+results
+eval
+**/__pycache__
+.git

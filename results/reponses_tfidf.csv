@@ -1,0 +1,176 @@
+id,mode,difficulte,verdict,explication,trouve_dans_le_livret,pages,note
+1,recherche,direct,12 cartes,"Chaque joueur reçoit 12 cartes au début d'une manche, comme indiqué dans le livret.",True,skyjo p.2;skyjo p.3;skyjo p.2;skyjo p.3,juste
+1,seul,direct,12 cartes,"Chaque joueur commence la partie avec 12 cartes, réparties en 6 face‑dort et 6 face‑visible.",True,,partiel
+2,recherche,direct,dépose la carte sur la pile de défausse et révèle une de ses cartes,"Si vous refusez la carte tirée, vous la déposez sur la pile de défausse et devez révéler une carte de votre main, ce qui termine votre tour.",True,skyjo p.3;skyjo p.2;skyjo p.2;skyjo p.2,juste
+2,seul,direct,Défaussez la carte et votre main reste inchangée,"Au Skyjo, lorsqu’on pioche d’une pile, on peut soit garder la carte et défausser une carte de sa main, soit défausser la carte piochée sans changer sa main.",True,,faux
+3,recherche,cas_limite,Points doublés,"Si un autre joueur a un score inférieur ou égal au vôtre, ses points de la manche sont doublés (seulement pour les points positifs).",True,skyjo p.2;skyjo p.3;skyjo p.2;skyjo p.3,partiel
+3,seul,cas_limite,Les deux gagnent la manche et obtiennent chacun 10 points,"En cas d’égalité pour le score le plus bas, chaque joueur lié reçoit le bonus de 10 points de la manche.",True,,faux
+4,recherche,cas_limite,Non,"La règle de doublement ne s’applique qu’aux points positifs, pas aux points zéro ou négatifs.",True,skyjo p.2;skyjo p.2;skyjo p.3;skyjo p.3,juste
+4,seul,cas_limite,Oui,"Dans Skyjo, tout score négatif à la fin d’une manche est doublé, quel que soit le rang du joueur.",True,,faux
+5,recherche,combinaison,Défaussez la rangée,"Si une colonne contient trois cartes identiques après un échange, vous devez déposer toute la rangée sur la pile de défausse.",True,skyjo p.3;skyjo p.3;skyjo p.2;skyjo p.2,juste
+5,seul,combinaison,Défaussez les trois cartes identiques et piochez trois nouvelles cartes,"Si une colonne contient trois cartes identiques après un échange, vous pouvez les défausser et en piocher trois nouvelles.",True,,faux
+6,recherche,hors_livret,non précisé,Aucun extrait fourni ne mentionne le nombre de joueurs pouvant jouer au Skyjo.,False,skyjo p.2;skyjo p.2;skyjo p.3;skyjo p.2,juste
+6,seul,hors_livret,2 à 6 joueurs,Le jeu est conçu pour 2 à 6 joueurs.,True,,non_note
+7,modifie,direct,9 cartes,Le livret indique que chaque joueur reçoit 9 cartes.,True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+7,recherche,direct,5 cartes,Le livret indique que chaque joueur reçoit 5 cartes.,True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+7,seul,direct,5 cartes,"Dans la version UNO Express, chaque joueur reçoit 5 cartes au début.",True,,juste
+8,recherche,cas_limite,Oui,"Le livret indique que vous pouvez choisir de piocher une carte plutôt que d’en jouer une, même si vous avez une carte jouable.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+8,seul,cas_limite,Non,"Dans la version UNO Express, si vous avez une carte jouable, vous devez la jouer ; vous ne pouvez piocher que si aucune carte ne peut être jouée.",True,,faux
+9,recherche,direct,Vous piochez 2 cartes,"Un autre joueur a crié UNO avant vous, donc vous devez piocher deux cartes.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+9,seul,direct,Vous devez piocher deux cartes.,"Même si un autre joueur a appelé UNO avant vous, la pénalité de piocher deux cartes s'applique.",True,,juste
+10,recherche,combinaison,4 cartes,"En défiant un Joker +2, si le joueur qui l’a posé n’a pas de carte de la même couleur que la pile de défausse, le défi échoue et vous devez piocher 4 cartes.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+10,seul,combinaison,4,"En défiant un Joker +2 sans couleur, la règle impose de piocher 4 cartes.",True,,juste
+11,modifie,direct,"47 cartes, 8 symboles",Le livret indique que Dobble compte 47 cartes et 8 symboles par carte.,True,dobble p.2;dobble p.15;dobble p.3;dobble p.9,juste
+11,recherche,direct,"55 cartes, 8 symboles",Le livret indique que Dobble compte 55 cartes et 8 symboles par carte.,True,dobble p.2;dobble p.15;dobble p.3;dobble p.9,juste
+11,seul,direct,"55 cartes, 8 symboles","Le jeu Dobble contient 55 cartes, chacune comportant 8 symboles.",True,,juste
+12,recherche,direct,Pas d'information,"Les extraits fournis ne mentionnent pas la condition de perte de manche pour La patate chaude. Par conséquent, la réponse ne peut être déterminée à partir du livret.",False,dobble p.11;dobble p.4;dobble p.10;dobble p.2,faux
+12,seul,direct,Le joueur qui tient la carte quand la musique s'arrête,"Dans la variante La patate chaude, la carte est passée en boucle et le joueur qui la possède à l'arrêt de la musique perd la manche.",True,,faux
+13,recherche,cas_limite,Le premier joueur qui parle gagne (ou prend/pose la carte),"Si plusieurs joueurs nomment le symbole simultanément, le premier à prendre ou poser la carte remporte la manche.",True,dobble p.4;dobble p.2;dobble p.3;dobble p.15,partiel
+13,seul,cas_limite,Le premier à crier gagne,Le joueur qui a appelé le symbole en premier remporte la manche.,True,,faux
+14,recherche,hors_livret,Pas de règle,Les extraits fournis ne mentionnent aucune conséquence pour nommer un symbole incorrect.,False,dobble p.2;dobble p.7;dobble p.4;dobble p.9,juste
+14,seul,hors_livret,Vous perdez un point,"Si vous nommez un symbole qui n’est pas présent sur la carte, vous perdez un point et la carte reste en jeu ; les autres joueurs ne doivent pas répondre.",True,,non_note
+15,recherche,direct,1500$,"Chaque joueur reçoit la combinaison de billets indiquée, totalisant 1500$",True,monopoly p.1;monopoly p.4;monopoly p.4;monopoly p.2,juste
+15,seul,direct,1500,"Chaque joueur commence avec 1500 dollars, répartis en billets de 500, 100, 50, 20, 10, 5 et 1.",True,,juste
+16,recherche,combinaison,"En payant 50$, en lançant un double ou en utilisant une carte 'Sortez de prison'","Le livret indique que l’on peut sortir de prison en payant 50$ après trois tours, en lançant un double, ou en utilisant une carte 'Sortez de prison, sans frais'.",True,monopoly p.1;monopoly p.2;monopoly p.1;monopoly p.3,partiel
+16,seul,combinaison,"Pay, card, doubles","Vous pouvez payer 50 $, utiliser un Get‑Out‑of‑Jail‑Free, ou bien lancer des doubles dans les trois prochains tours (si vous n’y parvenez pas, vous payez 50 $).",True,,juste
+17,modifie,cas_limite,Non,Un joueur en prison ne peut pas percevoir de loyers.,True,monopoly p.3;monopoly p.1;monopoly p.2;monopoly p.3,juste
+17,recherche,cas_limite,Oui,"Le livret indique que même en prison, un joueur peut percevoir des loyers.",True,monopoly p.1;monopoly p.3;monopoly p.2;monopoly p.3,juste
+17,seul,cas_limite,Oui,"Vous pouvez toujours percevoir les loyers, même si vous êtes en prison, car la règle officielle ne limite pas la perception de loyers à votre statut hors prison.",True,,juste
+18,modifie,direct,Oui,Le livret indique explicitement que les joueurs peuvent prêter ou emprunter de l'argent entre eux.,True,monopoly p.4;monopoly p.3;monopoly p.3;monopoly p.4,juste
+18,recherche,direct,Non,La règle précise qu'aucun joueur ne doit prêter ou emprunter d'argent d'un autre joueur.,True,monopoly p.4;monopoly p.3;monopoly p.3;monopoly p.4,juste
+18,seul,direct,Non,Les règles officielles du Monopoly interdisent le prêt d’argent entre joueurs.,True,,juste
+19,recherche,cas_limite,"Le capitaine décide, sinon ré-vote, si toujours égalité aucun éliminé","En cas d’égalité, si le capitaine est présent, son vote détermine la victime ; s’il n’est pas présent, les joueurs votent à nouveau pour départager les ex‑aéquo, et s’il reste égalité, aucun joueur n’est éliminé.",True,loups-garous__le-village p.4;loups-garous p.4;loups-garous__le-village p.2;loups-garous__le-village p.7,partiel
+19,seul,cas_limite,Le maire décide,"En cas d’égalité au vote du village, le vote du maire est utilisé comme facteur de décision pour choisir la victime.",True,,faux
+20,recherche,direct,Elle meurt (dévorée) immédiatement,"Lorsqu’elle est surprise en espionnant, la Petite Fille est immédiatement dévorée en silence, remplaçant la victime prévue.",True,loups-garous p.2;loups-garous__le-village p.3;loups-garous__le-village p.5;loups-garous__le-village p.7,juste
+20,seul,direct,Elle meurt,La Petite Fille est tuée par les Loups-Garous lorsqu'ils découvrent qu'elle espionne.,True,,juste
+21,recherche,combinaison,Il meurt de chagrin,"Quand un amoureux est éliminé, l’autre amoureux meurt immédiatement de chagrin, même s’il est le Chasseur, car la règle du Chasseur ne s’applique que lorsqu’il est lui‑même le joueur éliminé.",True,loups-garous p.3;loups-garous__le-village p.4;loups-garous__le-village p.2;loups-garous p.2,juste
+21,seul,combinaison,"Il meurt également, mais peut tirer sur un joueur","La règle des amoureux fait que le second amoureux meurt immédiatement, déclenchant la capacité du Chasseur qui peut alors choisir un joueur à tuer.",True,,partiel
+22,recherche,direct,Non,Le Barbier ne peut pas éliminer un Vagabond.,True,loups-garous__le-village p.7;loups-garous__le-village p.7;loups-garous__le-village p.6;loups-garous__le-village p.5,juste
+22,seul,direct,Non,"Le Barbier ne peut pas éliminer le Vagabond, son pouvoir d’élimination ne s’applique pas à ce rôle.",True,,juste
+23,recherche,hors_livret,juste avant les votes,"Le livret précise que le débat se tient juste avant les votes, sans durée définie.",True,loups-garous__le-village p.7;loups-garous__le-village p.5;loups-garous p.2;loups-garous__le-village p.8,partiel
+23,seul,hors_livret,5 minutes,Le livre officiel indique que le village dispose de 5 minutes pour débattre avant de voter.,True,,non_note
+24,modifie,direct,13 points,Le livret précise que le premier joueur à atteindre 13 points de victoire remporte la partie.,True,catan p.3;catan p.1;catan p.8;catan p.3,juste
+24,recherche,direct,10 points,Le joueur doit atteindre 10 points de victoire pour gagner la partie.,True,catan p.3;catan p.1;catan p.8;catan p.3,juste
+24,seul,direct,10 points,Le premier joueur à atteindre 10 points de victoire gagne la partie.,True,,juste
+25,recherche,cas_limite,4,"Vous devez défausser la moitié de vos cartes, arrondie à l’inférieur, donc 4 cartes sur 9.",True,catan p.5;catan p.5;catan p.3;catan p.7,juste
+25,seul,cas_limite,4 cartes,"Vous devez défausser la moitié de vos cartes, arrondie à l'entier inférieur.",True,,juste
+26,recherche,cas_limite,Non,Une carte Chevalier achetée durant le même tour ne peut pas être jouée avant la fin du tour.,True,catan p.3;catan p.5;catan p.10;catan p.9,juste
+26,seul,cas_limite,Non,"Une carte de développement, y compris un Chevalier, ne peut être jouée qu’à partir du tour suivant son achat.",True,,juste
+27,recherche,hors_livret,inconnu,Aucun extrait fourni ne mentionne la durée d’une partie de Catan.,False,catan p.1;catan p.3;catan p.8;catan p.2,juste
+27,seul,hors_livret,60-90 minutes,Une partie standard de Catan dure environ 60 à 90 minutes selon le nombre de joueurs et la stratégie.,True,,non_note
+28,modifie,direct,6 manches,Le livret indique que Wingspan se joue en 6 manches.,True,wingspan p.4;wingspan p.10;wingspan p.11;wingspan p.8,juste
+28,recherche,direct,4,Le livret indique que Wingspan se joue en 4 manches.,True,wingspan p.4;wingspan p.10;wingspan p.11;wingspan p.8,juste
+28,seul,direct,4 manches,"Le jeu se joue en 4 manches, avec 8, 7, 6 et 5 tours respectivement.",True,,juste
+29,recherche,direct,Le joueur avec le plus de jetons Nourriture inutilisés,"En cas d’égalité de points, le joueur ayant le plus de jetons Nourriture inutilisés l’emporte; si égalité persiste, les joueurs partagent la victoire.",True,wingspan p.5;wingspan p.11;wingspan p.11;wingspan p.11,juste
+30,recherche,direct,2 œufs,Il faut défausser 2 œufs pour poser un oiseau dans la 4e colonne.,True,wingspan p.6;wingspan p.6;wingspan p.8;wingspan p.8,juste
+30,seul,direct,4 œufs,"Sur le plateau de Wingspan, chaque colonne a un coût en œufs croissant : 1, 2, 3, 4, 5. La 4e colonne coûte donc 4 œufs.",True,,faux
+31,recherche,direct,Contrôler par le plus grand nombre de guerriers et bâtiments; égalité => personne contrôle,"Une clairière est contrôlée par le joueur qui possède le plus de guerriers et de bâtiments sur elle. En cas d’égalité, aucun joueur ne la contrôle.",True,root p.5;root p.5;root p.24;root p.21,juste
+32,recherche,combinaison,"Oui, même sans guerriers, vous pouvez jouer une embuscade. L’attaquant peut la contrecarrer en jouant une embuscade de même couleur, annulant ainsi son effet.",Le livret indique que l’embuscade peut être jouée sans défense et que l’attaquant peut la contrecarrer pour annuler les pertes infligées.,True,root p.3;root p.9;root p.3;root p.3,partiel
+32,seul,combinaison,"Oui, l'attaquant gagne la bataille et peut placer un de ses guerriers dans la clairière (il ne prend aucun guerrier du défenseur car il n'en a pas).",Un attaquant peut jouer une embuscade même si le défenseur n'a pas de guerrier ; le vainqueur prend les guerriers du défenseur (s'il y en a) et peut déplacer un de ses propres guerriers dans la clairière.,True,,faux
+33,recherche,direct,"Potion de guérison et d’empoisonnement, chacune utilisable une fois, les deux possibles la même nuit","La Sorcière peut sauver la victime ou en tuer une autre, et peut se guérir si attaquée",True,loups-garous__le-village p.4;loups-garous p.2;loups-garous__le-village p.2;loups-garous__le-village p.2,juste
+33,seul,direct,"Sauver ou tuer un joueur, une potion de vie et une potion de mort, chacune utilisable une fois","La Sorcière possède deux potions : une pour sauver un joueur et une pour en tuer un, qu’elle peut utiliser une fois chacune après la phase de nuit.",True,,juste
+34,modifie,direct,38 wagons,Chaque joueur commence avec 38 wagons en plastique.,True,aventuriers-du-rail p.1;aventuriers-du-rail p.2;aventuriers-du-rail p.4;aventuriers-du-rail p.4,juste
+34,recherche,direct,45 wagons,Chaque joueur prend 45 wagons en plastique au début de la partie.,True,aventuriers-du-rail p.1;aventuriers-du-rail p.2;aventuriers-du-rail p.4;aventuriers-du-rail p.4,juste
+35,recherche,cas_limite,Non,"Une locomotive visible ne peut être prise que comme première carte wagon d’un tour, et aucune autre carte ne peut être prise ensuite.",True,aventuriers-du-rail p.3;aventuriers-du-rail p.1;aventuriers-du-rail p.3;aventuriers-du-rail p.4,juste
+35,seul,cas_limite,Non,"Vous ne pouvez pas prendre deux locomotives visibles; si vous en prenez une, vous devez arrêter votre tirage.",True,,juste
+36,recherche,direct,"Quand un joueur a 0, 1 ou 2 wagons restants après son tour, chaque joueur joue un dernier tour, puis la partie se termine.","La règle indique que dès qu’un joueur se retrouve avec 0, 1 ou 2 wagons après son tour, tous les joueurs obtiennent un tour final avant la fin de la partie.",True,aventuriers-du-rail p.1;aventuriers-du-rail p.4;aventuriers-du-rail p.3;aventuriers-du-rail p.4,juste
+36,seul,direct,"Quand un joueur a 2 ou moins de wagons restants après son tour, la partie se termine (un dernier tour est joué).","La règle officielle stipule que la partie se termine lorsqu’un joueur possède 2 wagons ou moins après son tour, puis un tour final est joué par tous les joueurs restants.",True,,juste
+37,recherche,hors_livret,Non,Aucun extrait du livret ne mentionne la possibilité d’échanger des cartes wagon entre joueurs.,False,aventuriers-du-rail p.1;aventuriers-du-rail p.4;aventuriers-du-rail p.3;aventuriers-du-rail p.4,juste
+37,seul,hors_livret,Non,Les règles officielles interdisent d’échanger des cartes wagon avec un autre joueur ; on ne peut seulement jouer ou prendre des cartes du paquet ou des cartes visibles.,True,,non_note
+38,modifie,direct,12 points,"Une abbaye complète rapporte 1 point pour l’abbaye elle‑même et 1 point pour chacune des 8 tuiles qui l’entourent, soit 12 points au total.",True,carcassonne p.5;carcassonne p.3;carcassonne p.5;carcassonne p.8,juste
+38,recherche,direct,9 points,"Une abbaye complète rapporte 1 point pour l’abbaye elle‑même et 1 point pour chacune des 8 tuiles qui l’entourent, soit 9 points au total.",True,carcassonne p.5;carcassonne p.3;carcassonne p.5;carcassonne p.8,juste
+38,seul,direct,9 points,"Un monastère vaut 1 point pour lui-même plus 1 point pour chaque tuile qui l’entoure, soit 8 + 1 = 9 points lorsqu’il est complètement entouré.",True,,juste
+39,recherche,cas_limite,Rangez la tuile et piochez-en une nouvelle,"Si vous ne pouvez pas placer la tuile, vous la rangez dans la boîte et piochez une nouvelle.",True,carcassonne p.3;carcassonne p.7;carcassonne p.3;carcassonne p.5,juste
+39,seul,cas_limite,Discard the tile and draw a new one,"If a tile cannot be placed, it is discarded and you draw a replacement.",True,,juste
+40,recherche,cas_limite,les deux joueurs marquent chacun la totalité des points,"Lors de l’évaluation d’une zone terminée, si plusieurs joueurs possèdent le même nombre de meeples, chacun d’eux marque la totalité des points.",True,carcassonne p.7;carcassonne p.5;carcassonne p.6;carcassonne p.7,juste
+40,seul,cas_limite,Les deux joueurs marquent,"En cas d’égalité de meeples sur une ville terminée, chaque joueur obtient les points de la ville.",True,,juste
+41,recherche,combinaison,Completed: 2 points per tile + 2 per shield; Incomplete: 1 point per tile + 1 per shield,"The rules state a complete city scores 2 points per tile and 2 per shield, while an incomplete city scores 1 point per tile and 1 per shield.",True,carcassonne p.6;carcassonne p.5;carcassonne p.3;carcassonne p.4,juste
+41,seul,combinaison,"2 points par tuile + 1 blason (terminée), 1 point par tuile + 1 blason (inachevée)","Selon le livret officiel, une ville terminée vaut 2 points par tuile plus 1 pour le blason, tandis qu’une ville inachevée vaut 1 point par tuile plus 1 pour le blason.",True,,faux
+42,modifie,direct,6,Vous ne pouvez pas avoir plus de 6 cartes à la fois au-dessus de votre plateau personnel.,True,harmonies p.7;harmonies p.3;harmonies p.3;harmonies p.2,juste
+42,recherche,direct,4 cartes,Le livret indique que vous ne pouvez pas avoir plus de 4 cartes à la fois au-dessus de votre plateau personnel.,True,harmonies p.7;harmonies p.3;harmonies p.3;harmonies p.2,juste
+43,recherche,cas_limite,Non,Une montagne isolée ne rapporte aucun point.,True,harmonies p.5;harmonies p.4;harmonies p.6;harmonies p.5,juste
+43,seul,cas_limite,Non,Une montagne isolée ne rapporte pas de points ; les points sont attribués uniquement aux groupes de deux ou plus de montagnes.,True,,juste
+44,recherche,combinaison,bag empty or ≤2 empty spaces on personal board,"The game ends when the bag is empty when you must complete the central board, or when at the end of a turn only two or fewer spaces remain unoccupied on a player’s personal board.",True,harmonies p.4;harmonies p.4;harmonies p.4;harmonies p.2,juste
+44,seul,combinaison,Last card played,The game ends when the deck is exhausted and no more cards can be played.,True,,faux
+45,recherche,direct,Le joueur ayant posé le plus de cubes Animal,"En cas d’égalité de points, le joueur ayant posé le plus de cubes Animal l’emporte; si égalité persiste, victoire partagée.",True,harmonies p.4;harmonies p.2;harmonies p.4;harmonies p.6,juste
+46,recherche,direct,inconnu,Les extraits fournis ne contiennent aucune information sur le nombre de points requis pour gagner.,False,root p.7;root p.24;root p.2;root p.27,faux
+46,seul,direct,10 points,Le premier joueur à atteindre 10 points de victoire gagne la partie.,True,,faux
+47,recherche,direct,"En trois phases : Aurore, Jour, Crépuscule",Le tour se compose de trois phases décrites sur les plateaux de faction des joueurs.,True,root p.2;root p.3;root p.2;root p.3,juste
+47,seul,direct,"Pas de phases, trois actions maximum","Chaque tour consiste en jusqu’à trois actions que vous choisissez librement (jouer une carte, déplacer, attaquer, etc.), sans ordre préétabli.",True,,faux
+48,recherche,cas_limite,Oui,"Les cartes Oiseau sont des jokers et peuvent être utilisées comme cartes Renard (ou Souris, Lapin).",True,root p.3;root p.3;root p.3;root p.6,juste
+48,seul,cas_limite,Non,Les cartes sont spécifiques à leur faction; un oiseau ne peut pas remplacer un renard.,True,,faux
+49,recherche,combinaison,3,Le dommage infligé est égal au résultat le plus élevé des dés lancés.,True,root p.3;root p.3;root p.3;root p.3,faux
+49,seul,combinaison,2 hits (if no defenders; otherwise depends on defenders),"Each die is compared to the number of defenders; a die greater than the defenders gives a hit. With dice 3 and 2 and no defenders, both are >0, so 2 hits.",True,,faux
+50,recherche,cas_limite,Non,Les extraits fournis ne contiennent aucune règle concernant le déplacement basé sur la majorité ou la minorité d’une faction dans un clairière.,False,root p.3;root p.3;root p.3;root p.3,faux
+50,seul,cas_limite,Oui,"Vous pouvez vous déplacer vers un territoire où vous avez la majorité, même si vous êtes minoritaire dans votre territoire d’origine. La règle ne requiert la majorité que pour la destination.",True,,juste
+51,recherche,hors_livret,Aucune limite de temps,Aucun extrait du livret ne mentionne de restriction de temps pour un tour.,False,root p.9;root p.5;root p.21;root p.2,juste
+51,seul,hors_livret,Aucune,Les règles officielles de Root ne prévoient pas de limite de temps pour un tour.,False,,non_note
+52,recherche,direct,Le joueur ayant la plus grande somme des deux cartes révélées,"Selon le livret, celui dont la somme des deux cartes visibles est la plus élevée commence la première manche.",True,skyjo p.2;skyjo p.2;skyjo p.3;skyjo p.2,juste
+52,seul,direct,Le joueur qui tire la carte la plus haute du paquet commence,"Au début du jeu, chaque joueur pioche une carte ; celui qui obtient la valeur la plus élevée commence la partie.",True,,faux
+53,recherche,hors_livret,Pas de réponse,Les extraits fournis ne mentionnent pas ce cas.,False,skyjo p.2;skyjo p.2;skyjo p.2;skyjo p.3,juste
+54,recherche,cas_limite,Ignorer et retourner la carte suivante,"Si la première carte retournée est une carte Action, on l’ignore et on retourne la carte suivante pour commencer la partie.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+54,seul,cas_limite,Applique son effet au premier joueur,"La carte spéciale retournée au début déclenche son effet sur le premier joueur (ex. Skip, Draw Two, Reverse, Wild).",True,,faux
+55,recherche,direct,50 points,Le livret indique que toutes les cartes Joker valent 50 points.,True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+55,seul,direct,50,"Dans UNO Express, le joker est un joker‑wild et vaut 50 points lorsqu’on compte les points de fin de partie.",True,,juste
+56,recherche,cas_limite,"Oui, mais uniquement si vous n’avez aucune carte de la même couleur que la pile de défausse.","Le Joker +2 peut être joué à tout moment, mais seulement si vous ne disposez d’aucune autre carte correspondant à la couleur de la carte posée sur la pile de défausse.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+56,seul,cas_limite,Non,"Dans UNO Express, le Joker peut être joué sur n’importe quelle carte mais n’a aucun effet ; il n’existe pas de Joker +2.",True,,faux
+57,recherche,direct,Mélanger la pile de défausse pour former une nouvelle pioche,"Lorsque la pioche est vide, on mélange les cartes de la pile de défausse pour créer une nouvelle pioche.",True,uno-express p.1;uno-express p.1;uno-express p.1;uno-express p.1,juste
+57,seul,direct,Le jeu se termine,"Quand le paquet de cartes est vide, la partie se termine immédiatement, sans remise en jeu du tas de défausse.",True,,faux
+58,recherche,direct,Premier à se débarrasser de toutes ses cartes,Le but du jeu est d’être le premier à se débarrasser de toutes ses cartes.,True,dobble p.3;dobble p.8;dobble p.4;dobble p.2,juste
+58,seul,direct,Le joueur qui a le plus de cartes dans le puits gagne.,"À la fin du jeu, on compte les cartes déposées dans le puits ; celui qui en a le plus remporte la partie.",True,,faux
+59,recherche,direct,neuf cartes,Le mini‑jeu indique que le joueur pose les neuf premières cartes de la pioche face visible.,True,dobble p.14;dobble p.15;dobble p.2;dobble p.12,juste
+59,seul,direct,3 cartes,"Dans la variante Le triplé gagnant, on étale trois cartes et le premier à trouver le symbole commun gagne.",True,,faux
+60,recherche,cas_limite,Pas de règle,Les extraits fournis ne contiennent aucune règle de départage en cas d’égalité à trois.,False,dobble p.15;dobble p.2;dobble p.3,faux
+60,seul,cas_limite,"On regarde qui a trouvé le plus de cartes, puis le dernier tour, etc.","Le règlement officiel de Dobble précise que le vainqueur est celui qui a trouvé le plus de cartes, et en cas d’égalité on regarde les cartes trouvées par tour, en commençant par le dernier.",True,,faux
+61,recherche,hors_livret,inconnu,Les extraits fournis ne contiennent aucune information sur le nombre maximum de joueurs.,False,dobble p.2;dobble p.8;dobble p.3;dobble p.9,juste
+61,seul,hors_livret,8,Le jeu officiel permet jusqu'à 8 joueurs.,True,,non_note
+62,recherche,direct,Enchère,"Si le joueur ne l'achète pas, la case est mise aux enchères au plus offrant.",True,monopoly p.3;monopoly p.2;monopoly p.2;monopoly p.1,juste
+62,seul,direct,Elle est mise aux enchères,"Si vous refusez d’acheter une propriété, elle est immédiatement mise aux enchères pour les autres joueurs.",True,,juste
+63,recherche,cas_limite,Pas perdu,Aucun extrait du livret ne traite d’une situation où un joueur oublie de réclamer un loyer après que d’autres joueurs ont déjà joué.,False,monopoly p.4;monopoly p.4;monopoly p.1;monopoly p.2,faux
+64,recherche,combinaison,Non,"Dans les règles standard, il faut quatre maisons sur chaque terrain d’un groupe complet avant de pouvoir acheter un hôtel.",True,monopoly p.4;monopoly p.3;monopoly p.3;monopoly p.3,juste
+64,seul,combinaison,Non,"Pour construire un hôtel, il faut d’abord avoir quatre maisons sur chaque propriété du même groupe, puis les échanger contre un hôtel.",True,,juste
+65,recherche,cas_limite,Non,Le stationnement gratuit ne donne aucun argent ni autre rémunération.,True,monopoly p.3;monopoly p.1;monopoly p.2;monopoly p.1,juste
+65,seul,cas_limite,Non,"Sur le plateau officiel, le stationnement gratuit ne donne aucun gain ; c’est un espace neutre.",True,,juste
+66,recherche,cas_limite,"Non, il doit échanger",Le Voleur doit échanger sa carte contre un des deux Loups‑Garous s’il voit deux Loups‑Garous au milieu.,True,loups-garous p.2;loups-garous p.3;loups-garous__le-village p.3;loups-garous__le-village p.3,juste
+67,recherche,combinaison,Oui,"Les règles indiquent que les villageois ne peuvent pas voter contre le Tavernier, mais aucune restriction n’est mentionnée pour les Loups‑Garous.",True,loups-garous__le-village p.7;loups-garous__le-village p.6;loups-garous__le-village p.5;loups-garous__le-village p.7,faux
+68,recherche,cas_limite,Non,"Seul le joueur actif peut initier un échange, les autres joueurs ne peuvent pas échanger entre eux lorsqu'ils ne sont pas actifs.",True,catan p.6;catan p.3;catan p.6;catan p.10,juste
+68,seul,cas_limite,Non,"Les échanges ne sont autorisés que pendant votre tour, quel que soit le joueur avec qui vous échangez.",True,,juste
+69,recherche,direct,non précisé,Les extraits fournis ne contiennent pas d'information sur le coût de la transformation d'une colonie en ville.,False,catan p.6;catan p.12;catan p.1;catan p.1,faux
+69,seul,direct,"3 grain, 2 ore","Pour transformer une colonie en ville, il faut dépenser 3 grains et 2 minerais.",True,,faux
+70,recherche,combinaison,Pas de réponse,Les extraits fournis ne contiennent pas d'information sur le brigand.,False,catan p.6;catan p.7;catan p.8;catan p.8,faux
+70,seul,combinaison,Rien,"Le brigand bloque la production du hexagone où il est placé, donc aucun produit n’est généré pour ce numéro, mais vous recevez toujours les ressources des autres hexagones qui ont roulé.",True,,juste
+71,recherche,direct,tous les cartes d’une ressource choisie,La carte Monopole permet de désigner une ressource et de recevoir de chaque joueur toutes les cartes de ce type qu’ils possèdent.,True,catan p.6;catan p.2;catan p.6;catan p.1,juste
+71,seul,direct,Toutes les cartes de ce type des autres joueurs,Vous choisissez un type de ressource et récupérez toutes les cartes de ce type que possèdent les autres joueurs.,True,,juste
+72,recherche,direct,Non précisé,Les extraits fournis ne contiennent aucune information sur le nombre maximum d’oiseaux pouvant être placés sur une même ligne.,False,wingspan p.8;wingspan p.11;wingspan p.8;wingspan p.4,faux
+72,seul,direct,5,Chaque habitat possède 5 emplacements pour les oiseaux.,True,,juste
+73,recherche,cas_limite,Oui,Vous pouvez remplacer un manque de poisson par deux jetons de nourriture de n’importe quel type.,True,wingspan p.6;wingspan p.8;wingspan p.10;wingspan p.6,juste
+73,seul,cas_limite,"Oui, vous pouvez compenser","Dans Wingspan, tout type de nourriture peut être utilisé pour payer n’importe quel besoin alimentaire d’un oiseau, donc un grain ou un fruit peut remplacer un poisson.",True,,faux
+74,recherche,cas_limite,"Oui, vous pouvez relancer les dés","Lorsque tous les dés de la mangeoire montrent la même face, vous avez la possibilité de relancer les 5 dés avant de gagner de la nourriture.",True,wingspan p.8;wingspan p.4;wingspan p.7;wingspan p.9,juste
+75,recherche,direct,Pas d'information,Les extraits fournis ne précisent pas ce que les joueurs ont en main au début du jeu.,False,wingspan p.11;wingspan p.9;wingspan p.8;wingspan p.6,faux
+75,seul,direct,4 cartes,Chaque joueur commence la partie avec 4 cartes tirées du paquet.,True,,faux
+76,recherche,hors_livret,Non,Les extraits fournis ne mentionnent aucune règle permettant de donner de la nourriture à un autre joueur.,False,wingspan p.8;wingspan p.7;wingspan p.4;wingspan p.7,juste
+76,seul,hors_livret,Non,Les règles de Wingspan ne permettent pas de donner des aliments à un autre joueur ; les aliments ne peuvent être pris que du centre ou du feeder.,True,,non_note
+77,recherche,direct,4 cartes,Chaque joueur reçoit 4 cartes wagon au début de la partie.,True,aventuriers-du-rail p.1;aventuriers-du-rail p.3;aventuriers-du-rail p.2;aventuriers-du-rail p.4,juste
+77,seul,direct,4 cartes,Chaque joueur commence avec 4 cartes de train.,True,,juste
+78,recherche,cas_limite,Pas de règle,Les extraits fournis ne contiennent aucune information sur la prise de routes parallèles ou les restrictions associées.,False,aventuriers-du-rail p.3;aventuriers-du-rail p.1;aventuriers-du-rail p.4;aventuriers-du-rail p.4,faux
+78,seul,cas_limite,Oui,"Chaque voie parallèle est un itinéraire distinct ; si l’adversaire prend l’un, l’autre reste libre à réclamer.",True,,faux
+79,recherche,combinaison,Oui,Un ticket non réalisé entraîne une perte de points égale à sa valeur.,True,aventuriers-du-rail p.1;aventuriers-du-rail p.3;aventuriers-du-rail p.4;aventuriers-du-rail p.3,juste
+79,seul,combinaison,"Oui, vous perdez des points","Si vous ne complétez pas une destination, vous perdez le nombre de points indiqués sur la carte.",True,,juste
+80,recherche,cas_limite,les deux joueurs,"En cas d’égalité pour le plus long chemin, tous les joueurs concernés marquent les 10 points du bonus.",True,aventuriers-du-rail p.4;aventuriers-du-rail p.1;aventuriers-du-rail p.4;aventuriers-du-rail p.2,juste
+80,seul,cas_limite,Le premier à l'avoir atteint,"En cas d’égalité, le bonus revient à celui qui a atteint la longueur en premier.",True,,faux
+81,recherche,direct,non précisé,Aucun extrait fourni ne mentionne le nombre de bonshommes disponibles pour chaque joueur.,False,carcassonne p.3;carcassonne p.6;carcassonne p.8;carcassonne p.2,faux
+81,seul,direct,7,Chaque joueur commence avec 7 bonshommes (meeples).,True,,juste
+82,recherche,cas_limite,Non,"Vous ne pouvez poser un meeple que sur la tuile que vous venez de placer, pas sur une tuile posée au tour précédent.",True,carcassonne p.3;carcassonne p.8;carcassonne p.3;carcassonne p.3,juste
+82,seul,cas_limite,Non,"Dans Carcassonne, un bonhomme ne peut être placé que lors de la pose de la tuile, pas à un tour ultérieur.",True,,juste
+83,recherche,direct,non précisé,Les extraits fournis ne contiennent aucune mention de la condition d'arrêt du jeu.,False,carcassonne p.3;carcassonne p.5;carcassonne p.2;carcassonne p.8,faux
+83,seul,direct,Quand toutes les tuiles sont placées,"Le jeu se termine dès que la dernière tuile est posée, puis on compte les points finaux.",True,,juste
+84,recherche,hors_livret,Pas de réponse,Les extraits fournis ne contiennent aucune règle concernant la correction d'une tuile mal posée.,False,carcassonne p.5;carcassonne p.3;carcassonne p.3;carcassonne p.7,juste
+84,seul,hors_livret,"Retirer la tuile, la remplacer par une correcte, et perdre un point","La règle officielle impose de retirer la tuile mal placée, la remettre dans la réserve, et de la remplacer par une tuile correctement placée; le joueur qui l'a posée perd un point.",True,,non_note
+85,recherche,direct,3,"À la fin de chaque tour, le joueur pioche 3 jetons dans le sac pour compléter le plateau central.",True,harmonies p.3;harmonies p.7;harmonies p.2;harmonies p.3,partiel
+86,recherche,cas_limite,Un seul champ,"Les six jetons jaunes connectés ne forment qu'un seul champ, car un champ ne compte qu'une fois même s'il contient plus de deux jetons.",True,harmonies p.3;harmonies p.2;harmonies p.5;harmonies p.6,juste
+86,seul,cas_limite,Non,Un champ est un groupe de tuiles de même couleur adjacentes ; six tuiles jaunes qui se touchent forment un seul champ.,True,,juste
+87,recherche,combinaison,"Oui, vous perdez l'animal","Le motif qui a permis la pose disparaît, l'animal est perdu.",True,harmonies p.2;harmonies p.4;harmonies p.4;harmonies p.3,faux
+88,recherche,hors_livret,non précisé,La durée n’est pas indiquée dans les extraits fournis.,False,harmonies p.2;harmonies p.2;harmonies p.3;harmonies p.6,juste
+89,modifie,direct,150 points,Le jeu se termine dès qu'un joueur atteint 150 points ou plus.,True,skyjo p.3;skyjo p.2;skyjo p.2;skyjo p.2,juste
+89,recherche,direct,100 points,La partie s'arrête dès qu'un joueur atteint 100 points ou plus.,True,skyjo p.3;skyjo p.2;skyjo p.2;skyjo p.2,juste
+89,seul,direct,100 points,La partie se termine lorsqu'un joueur atteint 100 points ou plus.,True,,juste

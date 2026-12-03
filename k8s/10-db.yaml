@@ -1,0 +1,51 @@
+# Tier 3 : la base Postgres qui stocke les passages des livrets.
+apiVersion: v1
+kind: Secret
+metadata: {name: db, namespace: arbitrag}
+stringData:
+  POSTGRES_USER: arbitrag
+  POSTGRES_PASSWORD: arbitrag-demo   # mot de passe de démo, à changer hors cours
+  POSTGRES_DB: arbitrag
+---
+# Le disque qui survit quand le Pod Postgres redémarre.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: db-data, namespace: arbitrag}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 1Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: db, namespace: arbitrag}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}   # jamais 2 Postgres sur le même disque
+  selector: {matchLabels: {app: db}}
+  template:
+    metadata: {labels: {app: db}}
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:16-alpine
+          envFrom: [{secretRef: {name: db}}]
+          env:
+            - {name: PGDATA, value: /var/lib/postgresql/data/pgdata}
+          ports: [{containerPort: 5432}]
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
+          readinessProbe:
+            exec: {command: [pg_isready, -U, arbitrag]}
+            periodSeconds: 5
+          volumeMounts: [{name: data, mountPath: /var/lib/postgresql/data}]
+      volumes:
+        - {name: data, persistentVolumeClaim: {claimName: db-data}}
+---
+# Service ClusterIP : nom DNS "db" joignable seulement depuis le cluster.
+apiVersion: v1
+kind: Service
+metadata: {name: db, namespace: arbitrag}
+spec:
+  selector: {app: db}
+  ports: [{port: 5432}]
